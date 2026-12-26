@@ -184,6 +184,16 @@ figure svg.beeld { max-height: 70vh; }
 @media (max-width: 480px) { .kop { gap: .6rem; } .kop .praktijk { font-size: .75rem; } .kop .terug { font-size: .85rem; padding: .4rem .7rem; } }
 .beeld .getal { font-size: 52px; font-weight: 700; }
 .beeld .lab.wit { fill: #fff; font-weight: 700; }
+
+/* vier kaarten naast elkaar, of twee aan twee: geen kaart alleen op een rij */
+.kaarten.vier + .kaarten, h3.tussen + .kaarten { margin-top: 1rem; }
+.kaarten.vier { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.bel.twee-aan-twee { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+h3.tussen { font-size: 1.15rem; margin: 1.2rem 0 .6rem; }
+.poppen { display: block; height: 2.6rem; width: auto; max-width: 100%; margin: 0 0 .5rem; }
+@media (min-width: 881px) { .bel .twee-breed { grid-column: span 2; } }
+@media (max-width: 1240px) { .kaarten.vier { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .kaarten.vier, .bel.twee-aan-twee { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>

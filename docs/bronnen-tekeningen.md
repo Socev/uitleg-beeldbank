@@ -2,7 +2,7 @@
 
 Servier Medical Art, https://smart.servier.com, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Alle beelden zijn bewerkt: andere kleuren, lijnen en verhoudingen, en eigen toevoegingen. Licentie per pagina gelezen op 26-12-2026. De vectoren komen uit de PowerPoint-sets die op die pagina's staan (zelfde licentie); het verwijde hart (set Heart pathophysiology, dia 3) en de voeten (set People, dia 32) hebben geen eigen pagina.
 
-Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en prostaat, meniscus van bovenaf, spiercel met deurtje, onderbeen, meters en tekentjes.
+Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en prostaat, meniscus van bovenaf, spiercel met deurtje, onderbeen, meters en tekentjes; bij de nieuwe onderwerpen: het klepje, de maagbacterie en het bed (maag), zalf, afweercellen en prikkels (eczeem), pees, slijmbeurs, kapsel en de oefeningen (schouder) en enkelbanden en zwelling (enkel).
 
 | Onderwerp | Bronbeeld bij Servier (titel, datum op de pagina) | Licentie op die pagina |
 |---|---|---|
@@ -59,3 +59,14 @@ Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en pros
 | lage-rugpijn | [Normal vertebral column](https://smart.servier.com/smart_image/vertebral-column-side/), 2016-10-11 | CC BY 4.0 |
 | ssri | [Synapse](https://smart.servier.com/smart_image/synapse/), 2016-10-11 | CC BY 4.0 |
 | ssri | [Brain](https://smart.servier.com/smart_image/smart-brain/), 2016-10-11 | CC BY 4.0 |
+| maagklachten | [Gastroesophageal reflux disease (GERD)](https://smart.servier.com/smart_image/gastroesophageal-reflux-disease-gerd/), 2016-10-11 | CC BY 4.0 |
+| maagklachten | [Gastroesophageal reflux disease (GERD)](https://smart.servier.com/smart_image/smart-gastroesophageal-reflux-disease-gerd/), 2016-10-11 | CC BY 4.0 |
+| maagklachten | [Outlines](https://smart.servier.com/smart_image/smart-blue-man-shape/), 2016-10-11 | CC BY 4.0 |
+| eczeem | [Epidermis](https://smart.servier.com/smart_image/epidermis/), 2016-10-11 | CC BY 4.0 |
+| eczeem | [Outlines](https://smart.servier.com/smart_image/smart-blue-man-shape/), 2016-10-11 | CC BY 4.0 |
+| schouderklachten | [Clavicle fracture](https://smart.servier.com/smart_image/bone-fracture-clavicle/), 2016-10-11 | CC BY 4.0 |
+| schouderklachten | [Shoulder fracture](https://smart.servier.com/smart_image/shoulder-fracture/), 2016-10-11 | CC BY 4.0 |
+| schouderklachten | [Outlines](https://smart.servier.com/smart_image/smart-blue-man-shape/), 2016-10-11 | CC BY 4.0 |
+| verstuikte-enkel | [Ankle sprain](https://smart.servier.com/smart_image/sprain-ankle/), 2016-10-11 | CC BY 4.0 |
+| verstuikte-enkel | [Ankle sprain](https://smart.servier.com/smart_image/overview-sprain-ankle/), 2016-10-11 | CC BY 4.0 |
+| verstuikte-enkel | [Outlines](https://smart.servier.com/smart_image/smart-blue-man-shape/), 2016-10-11 | CC BY 4.0 |
