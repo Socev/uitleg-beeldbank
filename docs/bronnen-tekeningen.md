@@ -2,7 +2,7 @@
 
 Servier Medical Art, https://smart.servier.com, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Alle beelden zijn bewerkt: andere kleuren, lijnen en verhoudingen, en eigen toevoegingen. Licentie per pagina gelezen op 26-12-2026. De vectoren komen uit de PowerPoint-sets die op die pagina's staan (zelfde licentie); het verwijde hart (set Heart pathophysiology, dia 3) en de voeten (set People, dia 32) hebben geen eigen pagina.
 
-Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en prostaat, meniscus van bovenaf, spiercel met deurtje, onderbeen, meters en tekentjes; bij de nieuwe onderwerpen: het klepje, de maagbacterie en het bed (maag), zalf, afweercellen en prikkels (eczeem), pees, slijmbeurs, kapsel en de oefeningen (schouder), enkelbanden en zwelling (enkel), kuitspier, vernauwing, kleine bloedvaatjes en poppetjes (etalagebenen), de hele doorsnede van de onderbuik en de oefenhouding (urineverlies), het vergrote evenwichtsorgaan en de Epley-beweging (positieduizeligheid) en trommelvlies, vocht en gaatje (middenoorontsteking).
+Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en prostaat, meniscus van bovenaf, spiercel met deurtje, onderbeen, meters en tekentjes; bij de nieuwe onderwerpen: het klepje, de maagbacterie en het bed (maag), zalf, afweercellen en prikkels (eczeem), pees, slijmbeurs, kapsel en de oefeningen (schouder), enkelbanden en zwelling (enkel), kuitspier, vernauwing, kleine bloedvaatjes en poppetjes (etalagebenen), de hele doorsnede van de onderbuik en de oefenhouding (urineverlies), het vergrote evenwichtsorgaan en de Epley-beweging (positieduizeligheid), trommelvlies, vocht en gaatje (middenoorontsteking), antistoffen en pil (te snelle schildklier), de doorsnede van de heup met kraakbeen, spier en extra bot (heupartrose).
 
 | Onderwerp | Bronbeeld bij Servier (titel, datum op de pagina) | Licentie op die pagina |
 |---|---|---|
@@ -77,3 +77,12 @@ Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en pros
 | positieduizeligheid | [Female silhouette](https://smart.servier.com/smart_image/female-silhouette/), 2025-06-23 | CC BY 4.0 |
 | middenoorontsteking | [Ear](https://smart.servier.com/smart_image/ear/), 2016-10-11 | CC BY 4.0 |
 | middenoorontsteking | [Stages of life](https://smart.servier.com/smart_image/baby-shape-blue-overview/), 2016-10-11 | CC BY 4.0 |
+| schildklier-te-snel | [Normal thyroid](https://smart.servier.com/smart_image/normal-thyroid/), 2016-10-11 | CC BY 4.0 |
+| schildklier-te-snel | [Hyperthyroidism](https://smart.servier.com/smart_image/hyperthyroidism/), 2016-10-11 | CC BY 4.0 |
+| schildklier-te-snel | [Thyroid](https://smart.servier.com/smart_image/thyroid/), 2016-10-11 | CC BY 4.0 |
+| schildklier-te-snel | [Brain](https://smart.servier.com/smart_image/whole-brain/), 2016-10-11 | CC BY 4.0 |
+| schildklier-te-snel | [Outlines](https://smart.servier.com/smart_image/smart-blue-man-shape/), 2016-10-11 | CC BY 4.0 |
+| heupartrose | [Female pelvis](https://smart.servier.com/smart_image/pelvis/), 2016-10-11 | CC BY 4.0 |
+| heupartrose | [Femur](https://smart.servier.com/smart_image/femur/), 2016-10-11 | CC BY 4.0 |
+| heupartrose | [Total hip replacement](https://smart.servier.com/smart_image/hip-prosthesis/), 2016-10-11 | CC BY 4.0 |
+| heupartrose | [Outlines](https://smart.servier.com/smart_image/smart-blue-man-shape/), 2016-10-11 | CC BY 4.0 |
