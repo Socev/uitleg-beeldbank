@@ -1,7 +1,7 @@
 # Uitleg-beeldbank
 
 Anatomische uitlegtekeningen en eenvoudige teksten (taalniveau B1) voor tijdens het consult in de huisartsenpraktijk.
-Laat een patiënt zien wat er in de longen, het hart, de bloedvaten, de hersenen, de urinewegen, de maag, de huid of de gewrichten gebeurt, stap voor stap, op een tablet of een groot scherm.
+Laat een patiënt zien wat er in de longen, het hart, de bloedvaten, de hersenen, de urinewegen, de maag, de huid, het oor of de gewrichten gebeurt, stap voor stap, op een tablet of een groot scherm.
 
 Iedereen mag de plaatjes en teksten gebruiken, aanpassen en aanvullen, ook in de eigen praktijk of op de eigen website.
 Wel met naamsvermelding (ook van Servier Medical Art) en onder dezelfde licentie (zie [Licentie](#licentie)).
@@ -33,6 +33,10 @@ aangepast. Elke reeks begint nu met "Waar zit het?". De stappen zijn daardoor é
 | [Eczeem](eczeem/) | <img src="eczeem/beelden/huid-3-eczeem.svg" width="220" alt="Huid met eczeem in doorsnede"> | huid in 5 stappen (waar het zit, gezond, eczeem, basiszalf, medicijnzalf), soorten eczeem, smeren, zelf doen, bellen |
 | [Schouderklachten](schouderklachten/) | <img src="schouderklachten/beelden/schouder-3-pees-of-slijmbeurs.svg" width="220" alt="Schouder met een geprikkelde pees of slijmbeurs"> | schouder in 5 stappen (waar het zit, gezond, pees of slijmbeurs, stijve schouder, blijf bewegen), hoe lang het duurt, zelf doen, pijnstillers en een prik, bellen |
 | [Verstuikte enkel](verstuikte-enkel/) | <img src="verstuikte-enkel/beelden/enkel-4-dik-en-blauw.svg" width="220" alt="Verstuikte enkel, dik en blauw"> | enkel in 5 stappen (waar het zit, gezond, voet klapt om, dik en blauw, gebroken of niet), wat doe je wanneer, brace of tape, oefenen, bellen |
+| [Etalagebenen](etalagebenen/) | <img src="etalagebenen/beelden/been-3-je-loopt.svg" width="220" alt="Vernauwde slagader in het been tijdens het lopen"> | been in 5 stappen (waar het zit, gezonde slagader, lopen, stilstaan, waarom lopen helpt), wat je merkt, looptraining, wat nog meer helpt, bellen |
+| [Urineverlies bij vrouwen](urineverlies-bij-vrouwen/) | <img src="urineverlies-bij-vrouwen/beelden/blaas-3-bij-hoesten.svg" width="220" alt="Urineverlies bij hoesten"> | blaas in 6 stappen (waar het zit, plas ophouden, hoesten, ineens moeten, oefenen, ring), welke soort, bekkenbodem oefenen (met oefenhouding) en blaas trainen, behandeling, bellen |
+| [Positieduizeligheid](positieduizeligheid/) | <img src="positieduizeligheid/beelden/oor-3-losse-steentjes.svg" width="220" alt="Evenwichtsorgaan met losse steentjes"> | evenwichtsorgaan in 5 stappen, Epley-beweging in 5 stappen voor rechts en voor links, zelf doen, bellen |
+| [Middenoorontsteking bij kinderen](middenoorontsteking/) | <img src="middenoorontsteking/beelden/oor-3-ontstoken.svg" width="220" alt="Ontstoken middenoor"> | oor in 5 stappen (waar het zit, gezond, ontstoken, loopoor, daarna), wat je merkt per leeftijd, zelf doen, antibiotica en buisjes, bellen |
 
 ## Zo is een onderwerp opgebouwd
 
