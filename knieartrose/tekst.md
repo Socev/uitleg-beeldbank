@@ -4,11 +4,17 @@ Bij artrose in je knie wordt het kraakbeen dunner en minder glad. Je knie kan pi
 
 ## 1. Wat gebeurt er in je knie?
 
-Legenda: bot, kraakbeen, spier, vocht.
+### Stap 1: Waar zit het?
 
-### Stap 1: Gezonde knie
+![Waar zit het?](beelden/knie-1-waar-zit-het.svg)
 
-![Gezonde knie](beelden/knie-1-gezonde-knie.svg)
+#### Je knie
+
+In je knie komen de botten van je **bovenbeen** en je **onderbeen** bij elkaar. Rechts zie je de knie van opzij, van binnen.
+
+### Stap 2: Gezonde knie
+
+![Gezonde knie](beelden/knie-2-gezonde-knie.svg)
 
 #### Een gezonde knie
 
@@ -18,9 +24,9 @@ Op de uiteinden van de botten zit een laagje **kraakbeen**. Dat is heel glad. Zo
 
 De bovenbeenspier zit aan de voorkant van je bovenbeen. Die spier helpt je knie te strekken.
 
-### Stap 2: Artrose
+### Stap 3: Artrose
 
-![Artrose](beelden/knie-2-artrose.svg)
+![Artrose](beelden/knie-3-artrose.svg)
 
 #### Artrose
 
@@ -30,9 +36,9 @@ Als je langer artrose hebt, groeit er **extra bot** aan de randen. Je knie wordt
 
 Soms raakt je knie ontstoken. Dan doet hij meer pijn en kan hij dik worden. Veel mensen noemen artrose ook wel slijtage.
 
-### Stap 3: Bewegen en sterke spieren
+### Stap 4: Bewegen en sterke spieren
 
-![Bewegen en sterke spieren](beelden/knie-3-bewegen-en-sterke-spieren.svg)
+![Bewegen en sterke spieren](beelden/knie-4-bewegen-en-sterke-spieren.svg)
 
 #### Bewegen en sterke spieren
 
@@ -42,9 +48,9 @@ Een beetje extra pijn als je meer gaat bewegen is normaal. **De artrose wordt er
 
 Artrose gaat niet over. Maar met bewegen en oefenen heb je vaak minder last.
 
-### Stap 4: Minder gewicht
+### Stap 5: Minder gewicht
 
-![Minder gewicht](beelden/knie-4-minder-gewicht.svg)
+![Minder gewicht](beelden/knie-5-minder-gewicht.svg)
 
 #### Minder gewicht
 
@@ -53,6 +59,8 @@ Je knie draagt je **gewicht**. Bij elke stap en op de trap.
 Ben je te zwaar? Als je afvalt, hoeft je knie **minder gewicht** te dragen. Je kunt dan minder pijn hebben.
 
 Een diëtist of een leefstijlprogramma kan je helpen om af te vallen.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Wat merk je? En hoe weet je dat het artrose is?
 
@@ -167,4 +175,4 @@ Je kunt opeens niet meer op je been staan. **Bel dezelfde dag je huisarts.**
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

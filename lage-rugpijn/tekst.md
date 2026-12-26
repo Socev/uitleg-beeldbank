@@ -4,11 +4,17 @@ Pijn in je onderrug is heel gewoon. Meestal is er niets kapot en gaat de pijn va
 
 ## 1. Wat gebeurt er in je rug?
 
-Legenda: wervel, tussenwervelschijf, zenuw, rugspieren.
+### Stap 1: Waar zit het?
 
-### Stap 1: Gezonde rug
+![Waar zit het?](beelden/rug-1-waar-zit-het.svg)
 
-![Gezonde rug](beelden/rug-1-gezonde-rug.svg)
+#### Je onderrug
+
+Je onderrug zit **tussen je ribben en je billen**. Rechts zie je je onderrug van opzij, van binnen.
+
+### Stap 2: Gezonde rug
+
+![Gezonde rug](beelden/rug-2-gezonde-rug.svg)
 
 #### Een gezonde rug
 
@@ -16,9 +22,9 @@ Je rug bestaat uit botjes op elkaar: de **wervels**. Daartussen zitten zachte ku
 
 Achter de wervels lopen **zenuwen**. Eén grote zenuw loopt van je onderrug naar je been. Je **rugspieren** houden je rug stevig en laten hem bewegen.
 
-### Stap 2: Gewone rugpijn
+### Stap 3: Gewone rugpijn
 
-![Gewone rugpijn](beelden/rug-2-gewone-rugpijn.svg)
+![Gewone rugpijn](beelden/rug-3-gewone-rugpijn.svg)
 
 #### Gewone rugpijn
 
@@ -28,9 +34,9 @@ Je rug is gevoelig, maar er is **niets kapot**. Artsen noemen dit gewone rugpijn
 
 De pijn kan heel heftig zijn. Soms voel je hem ook in je bovenbeen.
 
-### Stap 3: Hernia
+### Stap 4: Hernia
 
-![Hernia](beelden/rug-3-hernia.svg)
+![Hernia](beelden/rug-4-hernia.svg)
 
 #### Een hernia
 
@@ -40,9 +46,9 @@ Je voelt dan vooral een scherpe **pijn in je bil of been**, tot in je onderbeen 
 
 Je been kan branden, prikken of doof voelen. Hoesten, niezen of persen kan meer pijn geven.
 
-### Stap 4: Bewegen helpt
+### Stap 5: Bewegen helpt
 
-![Bewegen helpt](beelden/rug-4-bewegen-helpt.svg)
+![Bewegen helpt](beelden/rug-5-bewegen-helpt.svg)
 
 #### Bewegen helpt
 
@@ -51,6 +57,8 @@ Met bewegen kun je **niets kapot maken**. Het helpt juist om beter te worden, oo
 Als je beweegt en je spieren rekt, **ontspannen** ze. Je rug wordt soepeler en vaak heb je minder pijn.
 
 Ook bij een hernia: blijf bewegen. Dan blijven je spieren sterk en soepel.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Gewone rugpijn of hernia: hoe lang duurt het?
 
@@ -164,4 +172,4 @@ Je hebt rugpijn en koorts. **Bel dezelfde dag je huisarts of de huisartsenpost.*
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

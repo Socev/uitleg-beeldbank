@@ -4,11 +4,19 @@ Bij diabetes type 2 zit er te veel suiker in je bloed. Vaak merk je daar niets v
 
 ## 1. Wat gebeurt er in je lichaam?
 
-Legenda: suiker, insuline (sleutel), lichaamscel.
+Legenda: suiker, insuline (sleutel).
 
-### Stap 1: Gezond
+### Stap 1: Waar zit het?
 
-![Gezond](beelden/suiker-1-gezond.svg)
+![Waar zit het?](beelden/suiker-1-waar-zit-het.svg)
+
+#### Je alvleesklier
+
+Je **alvleesklier** ligt boven in je buik, achter je maag. Hij maakt **insuline**. Dat gaat met je bloed naar je hele lichaam.
+
+### Stap 2: Gezond
+
+![Gezond](beelden/suiker-2-gezond.svg)
 
 #### Gezond
 
@@ -16,9 +24,9 @@ Als je eet, komt er **suiker** in je bloed. Die suiker is **brandstof** voor je 
 
 Je **alvleesklier** maakt **insuline**. Insuline werkt als een **sleutel**: die zet het deurtje van je cellen open. Dan kan de suiker de cel in.
 
-### Stap 2: Diabetes type 2
+### Stap 3: Diabetes type 2
 
-![Diabetes type 2](beelden/suiker-2-diabetes-type-2.svg)
+![Diabetes type 2](beelden/suiker-3-diabetes-type-2.svg)
 
 #### Diabetes type 2
 
@@ -28,9 +36,9 @@ De suiker blijft in je bloed. Je bloedsuiker is **te hoog**. Meestal **merk je d
 
 Soms krijg je wel klachten, zoals veel dorst, veel plassen of moe zijn. Te zwaar zijn, weinig bewegen en roken maken de kans op diabetes type 2 groter.
 
-### Stap 3: Na jaren
+### Stap 4: Na jaren
 
-![Na jaren](beelden/suiker-3-na-jaren.svg)
+![Na jaren](beelden/suiker-4-na-jaren.svg)
 
 #### Na jaren te veel suiker
 
@@ -40,9 +48,9 @@ Je kunt slechter gaan zien of **minder gevoel in je voeten** krijgen. En je hebt
 
 Daarom zijn de controles belangrijk, ook als je je goed voelt.
 
-### Stap 4: Wat helpt
+### Stap 5: Wat helpt
 
-![Wat helpt](beelden/suiker-4-wat-helpt.svg)
+![Wat helpt](beelden/suiker-5-wat-helpt.svg)
 
 #### Wat helpt
 
@@ -51,6 +59,8 @@ Daarom zijn de controles belangrijk, ook als je je goed voelt.
 **Medicijnen** helpen je bloedsuiker omlaag. Zo heb je minder kans op schade.
 
 Leef je gezond? Dan heb je soms minder of geen medicijnen nodig.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Wat kun je zelf doen?
 
@@ -170,4 +180,4 @@ Slik je zo'n pil en heb je pijn en zwelling bij je vagina, je schaamlippen of je
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

@@ -4,11 +4,17 @@ Een SSRI is een medicijn tegen depressie of angst. Het werkt in de hersenen, op 
 
 ## 1. Wat doet een SSRI?
 
-Legenda: serotonine (boodschapper), pompje, ontvanger.
+### Stap 1: Waar zit het?
 
-### Stap 1: Seintje
+![Waar zit het?](beelden/werking-1-waar-zit-het.svg)
 
-![Seintje](beelden/werking-1-seintje.svg)
+#### In je hersenen
+
+Je hersenen bestaan uit heel veel **zenuwcellen**. Tussen twee zenuwcellen zit een klein spleetje. Daar werkt de SSRI.
+
+### Stap 2: Seintje
+
+![Seintje](beelden/werking-2-seintje.svg)
 
 #### Een seintje doorgeven
 
@@ -16,9 +22,9 @@ Zenuwcellen geven elkaar seintjes. Dat doen ze met kleine boodschappers. Eén da
 
 Serotonine speelt een rol bij je stemming en bij angst.
 
-### Stap 2: Terughalen
+### Stap 3: Terughalen
 
-![Terughalen](beelden/werking-2-terughalen.svg)
+![Terughalen](beelden/werking-3-terughalen.svg)
 
 #### Het pompje haalt het terug
 
@@ -26,9 +32,9 @@ Na het seintje haalt een **pompje** de serotonine weer terug in de eerste zenuwc
 
 Zo stopt het seintje.
 
-### Stap 3: SSRI
+### Stap 4: SSRI
 
-![SSRI](beelden/werking-3-ssri.svg)
+![SSRI](beelden/werking-4-ssri.svg)
 
 #### De SSRI remt het pompje
 
@@ -36,15 +42,17 @@ Een SSRI remt het pompje. Daardoor blijft er **meer serotonine** tussen de zenuw
 
 SSRI betekent: selectieve serotonine-heropname-remmer.
 
-### Stap 4: Wennen
+### Stap 5: Wennen
 
-![Wennen](beelden/werking-4-wennen.svg)
+![Wennen](beelden/werking-5-wennen.svg)
 
 #### Je hersenen moeten wennen
 
 Het pompje wordt meteen geremd. Maar je hersenen hebben **een paar weken** nodig om zich aan te passen.
 
 Daarom merk je het effect pas na een tijdje. Hoe dit precies helpt, weten we nog niet helemaal.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Wanneer werkt het?
 
@@ -90,4 +98,4 @@ Heb je bijwerkingen, zoals slaperig of duizelig? Rijd dan niet zelf.
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

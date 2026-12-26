@@ -4,11 +4,17 @@ In je knie zitten 2 schijfjes van kraakbeen. Elk schijfje heet een meniscus. Zo'
 
 ## 1. Wat is de meniscus?
 
-Legenda: bot, kraakbeen, meniscus, scheur, vocht.
+### Stap 1: Waar zit het?
 
-### Stap 1: Gezonde knie
+![Waar zit het?](beelden/knie-1-waar-zit-het.svg)
 
-![Gezonde knie](beelden/knie-1-gezonde-knie.svg)
+#### Je knie
+
+De **meniscus** zit in je knie, **tussen de botten** van je bovenbeen en je onderbeen. Rechts zie je de knie van voren, van binnen.
+
+### Stap 2: Gezonde knie
+
+![Gezonde knie](beelden/knie-2-gezonde-knie.svg)
 
 #### Een gezonde knie
 
@@ -16,9 +22,9 @@ Tussen je **dijbeen** en je **scheenbeen** liggen 2 schijfjes kraakbeen. Elk sch
 
 Ze werken als een **schokdemper**. En ze helpen je knie soepel te bewegen.
 
-### Stap 2: Scheur na een draai
+### Stap 3: Scheur na een draai
 
-![Scheur na een draai](beelden/knie-2-scheur-na-een-draai.svg)
+![Scheur na een draai](beelden/knie-3-scheur-na-een-draai.svg)
 
 #### Scheur na een draai
 
@@ -28,9 +34,9 @@ Je knie doet pijn, vooral aan de binnenkant of de buitenkant. Vaak wordt hij **d
 
 Bij een flinke draai kunnen ook de banden in je knie beschadigd zijn. De huisarts onderzoekt dat.
 
-### Stap 3: Knie op slot
+### Stap 4: Knie op slot
 
-![Knie op slot](beelden/knie-3-knie-op-slot.svg)
+![Knie op slot](beelden/knie-4-knie-op-slot.svg)
 
 #### Knie op slot
 
@@ -40,9 +46,9 @@ Je kunt je knie dan opeens **niet meer helemaal strekken**. Dat doet pijn.
 
 Lukt het niet om je knie los te krijgen? **Bel dezelfde dag je huisarts.**
 
-### Stap 4: Slijtage
+### Stap 5: Slijtage
 
-![Slijtage](beelden/knie-4-slijtage.svg)
+![Slijtage](beelden/knie-5-slijtage.svg)
 
 #### Slijtage
 
@@ -51,6 +57,8 @@ Als je ouder wordt, wordt de meniscus **minder sterk**. Er komen **kleine scheur
 Soms heb je er ook [artrose](../knieartrose/tekst.md) bij: het kraakbeen op de botten wordt dunner.
 
 Bewegen en oefenen helpen het meest. Een operatie helpt meestal niet.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Na een draai of door slijtage?
 
@@ -181,4 +189,4 @@ Je kunt je been niet meer strekken, ook niet na liggen of hangen. **Bel dezelfde
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

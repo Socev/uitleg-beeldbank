@@ -4,9 +4,17 @@ COPD is een longziekte die niet meer overgaat. Het komt bijna altijd door roken.
 
 ## 1. Wat gebeurt er in je longen?
 
-### Stap 1: Gezond
+### Stap 1: Waar zit het?
 
-![Gezond](beelden/longen-1-gezond.svg)
+![Waar zit het?](beelden/longen-1-waar-zit-het.svg)
+
+#### Buisjes en longblaasjes
+
+Je ademt lucht in door je luchtpijp. Die splitst zich in **steeds kleinere buisjes**. Aan het eind van de kleinste buisjes zitten **longblaasjes**.
+
+### Stap 2: Gezond
+
+![Gezond](beelden/longen-2-gezond.svg)
 
 #### Gezonde longen
 
@@ -14,9 +22,9 @@ Lucht gaat door de **buisjes** naar de **longblaasjes**. Daar gaat zuurstof je b
 
 Er zijn heel veel kleine blaasjes. Samen hebben ze veel ruimte om zuurstof op te nemen.
 
-### Stap 2: COPD
+### Stap 3: COPD
 
-![COPD](beelden/longen-2-copd.svg)
+![COPD](beelden/longen-3-copd.svg)
 
 #### COPD
 
@@ -25,6 +33,8 @@ Door rook zijn de buisjes altijd een beetje ontstoken. Ze worden **nauwer** en e
 De longblaasjes gaan **kapot**. Er is minder plek om zuurstof op te nemen.
 
 Deze schade gaat niet meer weg.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. COPD of astma?
 
@@ -101,4 +111,4 @@ Zo benauwd dat je uitgeput raakt of bijna geen adem kunt halen. Suf worden. Een 
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

@@ -4,11 +4,17 @@ Bij een hoge bloeddruk is de druk in je bloedvaten te hoog. Je merkt daar meesta
 
 ## 1. Wat is bloeddruk, en wat doet een hoge bloeddruk?
 
-Legenda: bloed, wand van het bloedvat, te veel druk, lagere druk.
+### Stap 1: Waar zit het?
 
-### Stap 1: Gewone bloeddruk
+![Waar zit het?](beelden/bloeddruk-1-waar-zit-het.svg)
 
-![Gewone bloeddruk](beelden/bloeddruk-1-gewone-bloeddruk.svg)
+#### Je bloedvaten
+
+Je **hart** pompt bloed door je **bloedvaten**. Die lopen door je hele lichaam.
+
+### Stap 2: Gewone bloeddruk
+
+![Gewone bloeddruk](beelden/bloeddruk-2-gewone-bloeddruk.svg)
 
 #### Gewone bloeddruk
 
@@ -18,9 +24,9 @@ Je bloeddruk bestaat uit **2 getallen**. Het hart knijpt samen: de druk is hoog,
 
 Heb je net veel bewogen of veel stress? Dan is je bloeddruk hoger. Dat is normaal.
 
-### Stap 2: Hoge bloeddruk
+### Stap 3: Hoge bloeddruk
 
-![Hoge bloeddruk](beelden/bloeddruk-2-hoge-bloeddruk.svg)
+![Hoge bloeddruk](beelden/bloeddruk-3-hoge-bloeddruk.svg)
 
 #### Hoge bloeddruk
 
@@ -30,9 +36,9 @@ Het bloed drukt dan harder tegen de wand van je bloedvaten. Je **merkt** daar me
 
 Je bloeddruk wisselt. Daarom meet je of de huisartsenpraktijk vaker, soms ook thuis. Zo weet je of hij steeds te hoog is.
 
-### Stap 3: Na jaren
+### Stap 4: Na jaren
 
-![Na jaren](beelden/bloeddruk-3-na-jaren.svg)
+![Na jaren](beelden/bloeddruk-4-na-jaren.svg)
 
 #### Als het jaren zo blijft
 
@@ -45,9 +51,9 @@ Is je bloeddruk **jarenlang te hoog**? Dan heb je meer kans op een ziekte van ha
 
 Niet iedereen met een hoge bloeddruk krijgt deze ziektes.
 
-### Stap 4: Wat helpt
+### Stap 5: Wat helpt
 
-![Wat helpt](beelden/bloeddruk-4-wat-helpt.svg)
+![Wat helpt](beelden/bloeddruk-5-wat-helpt.svg)
 
 #### Wat helpt
 
@@ -56,6 +62,8 @@ Niet iedereen met een hoge bloeddruk krijgt deze ziektes.
 Rook je? Dan is **stoppen met roken** het belangrijkst. Beweeg genoeg, eet weinig zout en drink geen alcohol.
 
 Is je risico groot? Dan krijg je soms ook **medicijnen**. Die werken alleen als je ze elke dag neemt.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Het gaat om je totale risico
 
@@ -162,4 +170,4 @@ Heb je last van bijwerkingen, bespreek het dan met je huisarts en stop niet zelf
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

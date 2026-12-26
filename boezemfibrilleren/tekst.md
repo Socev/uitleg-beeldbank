@@ -4,9 +4,19 @@ Bij boezemfibrilleren klopt je hart onregelmatig, en vaak snel. Een andere naam 
 
 ## 1. Wat gebeurt er in je hart?
 
-### Stap 1: Normaal ritme
+Legenda: bloed met veel zuurstof, bloed met weinig zuurstof.
 
-![Normaal ritme](beelden/ritme-1-normaal-ritme.svg)
+### Stap 1: Waar zit het?
+
+![Waar zit het?](beelden/ritme-1-waar-zit-het.svg)
+
+#### Je hart
+
+Je hart zit in je borst, **tussen je longen**, iets naar links. Het is ongeveer zo groot als je vuist.
+
+### Stap 2: Normaal ritme
+
+![Normaal ritme](beelden/ritme-2-normaal-ritme.svg)
 
 #### Normaal ritme
 
@@ -14,9 +24,9 @@ De **sinusknoop** is de gangmaker van je hart. Hij geeft steeds een seintje: een
 
 Eerst knijpen de **boezems**, dan de **kamers**. Je hart klopt regelmatig.
 
-### Stap 2: Boezemfibrilleren
+### Stap 3: Boezemfibrilleren
 
-![Boezemfibrilleren](beelden/ritme-2-boezemfibrilleren.svg)
+![Boezemfibrilleren](beelden/ritme-3-boezemfibrilleren.svg)
 
 #### Boezemfibrilleren
 
@@ -26,9 +36,9 @@ De AV-knoop laat de seintjes onregelmatig door. Je hart klopt **onregelmatig**, 
 
 Je kunt hartkloppingen voelen, moe of duizelig zijn. Sommige mensen merken er niets van.
 
-### Stap 3: Stolsel
+### Stap 4: Stolsel
 
-![Stolsel](beelden/ritme-3-stolsel.svg)
+![Stolsel](beelden/ritme-4-stolsel.svg)
 
 #### Kans op een stolsel
 
@@ -36,15 +46,17 @@ Omdat de boezems trillen, stroomt het bloed langzamer. Vooral in het **hartoor**
 
 Een stolsel kan naar de hersenen gaan. Dat geeft een **beroerte** (herseninfarct).
 
-### Stap 4: Bloedverdunner
+### Stap 5: Bloedverdunner
 
-![Bloedverdunner](beelden/ritme-4-bloedverdunner.svg)
+![Bloedverdunner](beelden/ritme-5-bloedverdunner.svg)
 
 #### Een bloedverdunner beschermt
 
 Een bloedverdunner maakt de kans op een stolsel en een beroerte **kleiner**. Je hart kan wel onregelmatig blijven.
 
 Niet iedereen heeft een bloedverdunner nodig. Dat hangt af van je leeftijd en andere ziektes. Je huisarts rekent je risico uit en bespreekt het met je.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. De behandeling
 
@@ -116,4 +128,4 @@ Bel direct bij: bloed ophoesten of overgeven, zwarte ontlasting, bloed in je pla
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

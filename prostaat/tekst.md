@@ -4,11 +4,17 @@ Veel mannen moeten vaker plassen als ze ouder worden, of hebben een zwakkere str
 
 ## 1. Waar zit de prostaat en wat gebeurt er?
 
-Legenda: plas, prostaat, kanker.
+### Stap 1: Waar zit het?
 
-### Stap 1: Gewone prostaat
+![Waar zit het?](beelden/prostaat-1-waar-zit-het.svg)
 
-![Gewone prostaat](beelden/prostaat-1-gewone-prostaat.svg)
+#### Je prostaat
+
+Je prostaat zit onder in je buik, **onder je blaas**. Alleen mannen hebben een prostaat.
+
+### Stap 2: Gewone prostaat
+
+![Gewone prostaat](beelden/prostaat-2-gewone-prostaat.svg)
 
 #### Een gewone prostaat
 
@@ -18,9 +24,9 @@ Je plas stroomt van de blaas door de plasbuis naar buiten. De plasbuis loopt dwa
 
 De prostaat maakt het vocht waarin zaadcellen zwemmen.
 
-### Stap 2: Grotere prostaat
+### Stap 3: Grotere prostaat
 
-![Grotere prostaat](beelden/prostaat-2-grotere-prostaat.svg)
+![Grotere prostaat](beelden/prostaat-3-grotere-prostaat.svg)
 
 #### Een grotere prostaat
 
@@ -30,9 +36,9 @@ Een grotere prostaat kan op de plasbuis **drukken**. Dan kan je straal zwakker w
 
 Niet elke man met een grotere prostaat heeft daar last van. En plasklachten komen vaak ook door andere dingen.
 
-### Stap 3: Prostaatkanker
+### Stap 4: Prostaatkanker
 
-![Prostaatkanker](beelden/prostaat-3-prostaatkanker.svg)
+![Prostaatkanker](beelden/prostaat-4-prostaatkanker.svg)
 
 #### Prostaatkanker
 
@@ -42,9 +48,9 @@ Daarom drukt prostaatkanker bijna nooit op de plasbuis. Prostaatkanker geeft mee
 
 Alleen als de kanker al ver gegroeid is, geeft hij soms klachten.
 
-### Stap 4: Ook blaas en bekkenbodem
+### Stap 5: Ook blaas en bekkenbodem
 
-![Ook blaas en bekkenbodem](beelden/prostaat-4-ook-blaas-en-bekkenbodem.svg)
+![Ook blaas en bekkenbodem](beelden/prostaat-5-ook-blaas-en-bekkenbodem.svg)
 
 #### Meestal meer dingen tegelijk
 
@@ -54,6 +60,8 @@ Plasklachten komen meestal door **meer dingen tegelijk**, niet alleen door de pr
 - De **bekkenbodemspieren** zijn te slap of te gespannen.
 - De prostaat drukt op de plasbuis.
 - Harde poep, te zwaar zijn, veel koffie of alcohol, of sommige medicijnen.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Grotere prostaat of prostaatkanker: het verschil
 
@@ -150,4 +158,4 @@ Dit kan een blaasontsteking zijn. Mannen krijgen daar altijd antibiotica voor. *
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.
