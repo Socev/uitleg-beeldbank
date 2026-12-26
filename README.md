@@ -1,7 +1,7 @@
 # Uitleg-beeldbank
 
 Anatomische uitlegtekeningen en eenvoudige teksten (taalniveau B1) voor tijdens het consult in de huisartsenpraktijk.
-Laat een patiënt zien wat er in de longen, het hart, de bloedvaten, de hersenen, de urinewegen of de gewrichten gebeurt, stap voor stap, op een tablet of een groot scherm.
+Laat een patiënt zien wat er in de longen, het hart, de bloedvaten, de hersenen, de urinewegen, de maag, de huid of de gewrichten gebeurt, stap voor stap, op een tablet of een groot scherm.
 
 Iedereen mag de plaatjes en teksten gebruiken, aanpassen en aanvullen, ook in de eigen praktijk of op de eigen website.
 Wel met naamsvermelding (ook van Servier Medical Art) en onder dezelfde licentie (zie [Licentie](#licentie)).
@@ -29,6 +29,10 @@ aangepast. Elke reeks begint nu met "Waar zit het?". De stappen zijn daardoor é
 | [Lage rugpijn](lage-rugpijn/) | <img src="lage-rugpijn/beelden/rug-4-hernia.svg" width="220" alt="Onderrug met een hernia"> | rug in 5 stappen (waar het zit, gezond, gewone rugpijn, hernia, bewegen helpt), hoe lang het duurt, zelf doen en pijnstillers, foto of scan, bellen |
 | [Schildklier (te traag)](schildklier/) | <img src="schildklier/beelden/lichaam-3-te-langzaam.svg" width="220" alt="Te langzaam werkende schildklier"> | schildklier in 4 stappen, het tablet innemen, bloed prikken en controle, zwanger worden of zijn, bellen |
 | [Meniscusklachten](meniscus/) | <img src="meniscus/beelden/knie-3-scheur-na-een-draai.svg" width="220" alt="Gescheurde meniscus na een draaibeweging"> | knie in 5 stappen (waar het zit, gezond, scheur na een draai, knie op slot, slijtage), na een draai of door slijtage, tijdlijn herstel, zelf doen en pijnstillers, bellen |
+| [Maagklachten](maagklachten/) | <img src="maagklachten/beelden/maag-3-brandend-maagzuur.svg" width="220" alt="Maagzuur dat omhoogkomt in de slokdarm"> | maag in 5 stappen (waar het zit, gezond, brandend maagzuur, geprikkelde maag, hoger slapen), wat het erger maakt, 3 weken zelf doen, medicijnen stap voor stap (zonder doseringen), bellen |
+| [Eczeem](eczeem/) | <img src="eczeem/beelden/huid-3-eczeem.svg" width="220" alt="Huid met eczeem in doorsnede"> | huid in 5 stappen (waar het zit, gezond, eczeem, basiszalf, medicijnzalf), soorten eczeem, smeren, zelf doen, bellen |
+| [Schouderklachten](schouderklachten/) | <img src="schouderklachten/beelden/schouder-3-pees-of-slijmbeurs.svg" width="220" alt="Schouder met een geprikkelde pees of slijmbeurs"> | schouder in 5 stappen (waar het zit, gezond, pees of slijmbeurs, stijve schouder, blijf bewegen), hoe lang het duurt, zelf doen, pijnstillers en een prik, bellen |
+| [Verstuikte enkel](verstuikte-enkel/) | <img src="verstuikte-enkel/beelden/enkel-4-dik-en-blauw.svg" width="220" alt="Verstuikte enkel, dik en blauw"> | enkel in 5 stappen (waar het zit, gezond, voet klapt om, dik en blauw, gebroken of niet), wat doe je wanneer, brace of tape, oefenen, bellen |
 
 ## Zo is een onderwerp opgebouwd
 
