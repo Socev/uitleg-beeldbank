@@ -194,6 +194,16 @@ h3.tussen { font-size: 1.15rem; margin: 1.2rem 0 .6rem; }
 @media (min-width: 881px) { .bel .twee-breed { grid-column: span 2; } }
 @media (max-width: 1240px) { .kaarten.vier { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .kaarten.vier, .bel.twee-aan-twee { grid-template-columns: 1fr; } }
+.kaarten + p:not(.klein) { margin-top: 1rem; }
+.kaarten.twee-kaarten { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 1rem; }
+.kaart svg.beeld { display: block; width: 100%; height: auto; background: #fff; border-radius: 10px; margin: .4rem 0 .7rem; }
+.kaart.eerst { margin: .2rem 0 1rem; }
+.kaart.nu { margin: 0 0 1.4rem; }
+.kaart.nu h2 { font-size: 1.25rem; margin: 0 0 .5rem; }
+.kaart.nu ol { margin: 0; padding-left: 1.4rem; }
+.kaart.nu li { margin: .3rem 0; }
+@media (max-width: 880px) { .kaarten.twee-kaarten { grid-template-columns: 1fr; } }
+@media (min-width: 881px) { .punten.kolommen { columns: 2; column-gap: 2rem; } .punten.kolommen li { break-inside: avoid; } }
 </style>
 </head>
 <body>

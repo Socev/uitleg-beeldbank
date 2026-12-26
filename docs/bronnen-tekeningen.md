@@ -2,7 +2,7 @@
 
 Servier Medical Art, https://smart.servier.com, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Alle beelden zijn bewerkt: andere kleuren, lijnen en verhoudingen, en eigen toevoegingen. Licentie per pagina gelezen op 26-12-2026. De vectoren komen uit de PowerPoint-sets die op die pagina's staan (zelfde licentie); het verwijde hart (set Heart pathophysiology, dia 3) en de voeten (set People, dia 32) hebben geen eigen pagina.
 
-Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en prostaat, meniscus van bovenaf, spiercel met deurtje, onderbeen, meters en tekentjes; bij de nieuwe onderwerpen: het klepje, de maagbacterie en het bed (maag), zalf, afweercellen en prikkels (eczeem), pees, slijmbeurs, kapsel en de oefeningen (schouder) en enkelbanden en zwelling (enkel).
+Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en prostaat, meniscus van bovenaf, spiercel met deurtje, onderbeen, meters en tekentjes; bij de nieuwe onderwerpen: het klepje, de maagbacterie en het bed (maag), zalf, afweercellen en prikkels (eczeem), pees, slijmbeurs, kapsel en de oefeningen (schouder), enkelbanden en zwelling (enkel), kuitspier, vernauwing, kleine bloedvaatjes en poppetjes (etalagebenen), de hele doorsnede van de onderbuik en de oefenhouding (urineverlies), het vergrote evenwichtsorgaan en de Epley-beweging (positieduizeligheid) en trommelvlies, vocht en gaatje (middenoorontsteking).
 
 | Onderwerp | Bronbeeld bij Servier (titel, datum op de pagina) | Licentie op die pagina |
 |---|---|---|
@@ -70,3 +70,10 @@ Zelf getekend, zonder bron: blaas, prostaat, bekkenbodem, romp bij blaas en pros
 | verstuikte-enkel | [Ankle sprain](https://smart.servier.com/smart_image/sprain-ankle/), 2016-10-11 | CC BY 4.0 |
 | verstuikte-enkel | [Ankle sprain](https://smart.servier.com/smart_image/overview-sprain-ankle/), 2016-10-11 | CC BY 4.0 |
 | verstuikte-enkel | [Outlines](https://smart.servier.com/smart_image/smart-blue-man-shape/), 2016-10-11 | CC BY 4.0 |
+| etalagebenen | [Arterial circulation](https://smart.servier.com/smart_image/arterial-circulation-physiological-process/), 2016-10-11 | CC BY 4.0 |
+| etalagebenen | [Deep venous system](https://smart.servier.com/smart_image/venous-circulation-leg/), 2016-10-11 | CC BY 4.0 |
+| urineverlies-bij-vrouwen | [Female silhouette](https://smart.servier.com/smart_image/female-silhouette/), 2025-06-23 | CC BY 4.0 |
+| positieduizeligheid | [Ear](https://smart.servier.com/smart_image/ear/), 2016-10-11 | CC BY 4.0 |
+| positieduizeligheid | [Female silhouette](https://smart.servier.com/smart_image/female-silhouette/), 2025-06-23 | CC BY 4.0 |
+| middenoorontsteking | [Ear](https://smart.servier.com/smart_image/ear/), 2016-10-11 | CC BY 4.0 |
+| middenoorontsteking | [Stages of life](https://smart.servier.com/smart_image/baby-shape-blue-overview/), 2016-10-11 | CC BY 4.0 |
