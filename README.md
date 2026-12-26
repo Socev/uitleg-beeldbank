@@ -37,6 +37,8 @@ aangepast. Elke reeks begint nu met "Waar zit het?". De stappen zijn daardoor é
 | [Urineverlies bij vrouwen](urineverlies-bij-vrouwen/) | <img src="urineverlies-bij-vrouwen/beelden/blaas-3-bij-hoesten.svg" width="220" alt="Urineverlies bij hoesten"> | blaas in 6 stappen (waar het zit, plas ophouden, hoesten, ineens moeten, oefenen, ring), welke soort, bekkenbodem oefenen (met oefenhouding) en blaas trainen, behandeling, bellen |
 | [Positieduizeligheid](positieduizeligheid/) | <img src="positieduizeligheid/beelden/oor-3-losse-steentjes.svg" width="220" alt="Evenwichtsorgaan met losse steentjes"> | evenwichtsorgaan in 5 stappen, Epley-beweging in 5 stappen voor rechts en voor links, zelf doen, bellen |
 | [Middenoorontsteking bij kinderen](middenoorontsteking/) | <img src="middenoorontsteking/beelden/oor-3-ontstoken.svg" width="220" alt="Ontstoken middenoor"> | oor in 5 stappen (waar het zit, gezond, ontstoken, loopoor, daarna), wat je merkt per leeftijd, zelf doen, antibiotica en buisjes, bellen |
+| [Artrose in je heup](heupartrose/) | <img src="heupartrose/beelden/heup-4-artrose.svg" width="220" alt="Heup met artrose in doorsnede"> | heup in 6 stappen (waar het zit, waar je het voelt, gezond, artrose, sterke spieren, kunstheup), wat je merkt, zelf doen, pijnstillers (zonder doseringen), prik en kunstheup, bellen |
+| [Schildklier (te snel)](schildklier-te-snel/) | <img src="schildklier-te-snel/beelden/lichaam-4-ziekte-van-graves.svg" width="220" alt="Antistoffen zetten de schildklier aan bij de ziekte van Graves"> | schildklier in 5 stappen (waar het zit, gewoon, te snel, ziekte van Graves, met medicijnen), wat je merkt, drie behandelingen (zonder doseringen), zelf doen, bellen |
 
 ## Zo is een onderwerp opgebouwd
 

@@ -197,3 +197,4 @@ h3.tussen { font-size: 1.15rem; margin: 1.2rem 0 .6rem; }
 .kaart.nu li { margin: .3rem 0; }
 @media (max-width: 880px) { .kaarten.twee-kaarten { grid-template-columns: 1fr; } }
 @media (min-width: 881px) { .punten.kolommen { columns: 2; column-gap: 2rem; } .punten.kolommen li { break-inside: avoid; } }
+.let-op.los { margin-top: 1rem; }
