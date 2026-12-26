@@ -14,6 +14,19 @@ De tekst is getoetst aan Thuisarts en de NHG-Standaard Cardiovasculair risicoman
 
 Verandert de standaard of de Thuisarts-tekst, pas dan deze uitleg aan (zie CONTRIBUTING.md).
 
+## Tekeningen
+
+De anatomische tekeningen (sinds 26-12-2026) zijn gemaakt op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ze zijn aangepast: andere kleuren, lijnen en verhoudingen, en eigen toevoegingen. Onze bewerking valt onder CC BY-SA 4.0. Gebruik je een tekening, noem dan ook Servier Medical Art.
+
+Bronbeelden bij Servier:
+
+- [Arterial circulation](https://smart.servier.com/smart_image/arterial-circulation-physiological-process/)
+- [Arteries](https://smart.servier.com/smart_image/arteries-sagittal-overview/)
+- [Heart](https://smart.servier.com/smart_image/heart/)
+- [Brain](https://smart.servier.com/smart_image/smart-brain/)
+- [Kidney](https://smart.servier.com/smart_image/smart-kidney/)
+
 ## Gemaakt door
 
 - Huisartsenpraktijk Tolgaarde / Socev (2026)
+- Anatomie: Servier Medical Art (CC BY 4.0), aangepast

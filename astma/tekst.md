@@ -4,19 +4,25 @@ Bij astma zijn de buisjes in je longen extra gevoelig. Ze raken ontstoken en wor
 
 ## 1. Wat gebeurt er in je longen?
 
-Legenda: lucht, slijmvlies (binnenkant), spiertjes, slijm.
+### Stap 1: Waar zit het?
 
-### Stap 1: Gezond
+![Waar zit het?](beelden/longen-1-waar-zit-het.svg)
 
-![Gezond](beelden/longen-1-gezond.svg)
+#### De buisjes in je longen
+
+Je ademt lucht in door je luchtpijp. Die splitst zich in **steeds kleinere buisjes**, net als de takken van een boom. Bij astma zit het probleem in die buisjes.
+
+### Stap 2: Gezond
+
+![Gezond](beelden/longen-2-gezond.svg)
 
 #### Een gezond buisje
 
 Lucht gaat via buisjes je longen in en uit. Een gezond buisje is **ruim**. De lucht kan er makkelijk door.
 
-### Stap 2: Astma
+### Stap 3: Astma
 
-![Astma](beelden/longen-2-astma.svg)
+![Astma](beelden/longen-3-astma.svg)
 
 #### Astma: het buisje is ontstoken
 
@@ -24,9 +30,9 @@ Bij astma reageren de buisjes op prikkels, zoals stof of rook. De binnenkant raa
 
 Je hoest en je bent sneller benauwd.
 
-### Stap 3: Aanval
+### Stap 4: Aanval
 
-![Aanval](beelden/longen-3-aanval.svg)
+![Aanval](beelden/longen-4-aanval.svg)
 
 #### Een aanval: de spiertjes knijpen
 
@@ -34,9 +40,9 @@ De spiertjes rond het buisje **knijpen samen**. Het buisje wordt nog nauwer.
 
 Je bent erg benauwd. Je hoort vaak een piepend geluid bij het uitademen.
 
-### Stap 4: Luchtwegverwijder
+### Stap 5: Luchtwegverwijder
 
-![Luchtwegverwijder](beelden/longen-4-luchtwegverwijder.svg)
+![Luchtwegverwijder](beelden/longen-5-luchtwegverwijder.svg)
 
 #### Luchtwegverwijder: snel
 
@@ -44,15 +50,17 @@ Dit medicijn **ontspant de spiertjes**. Het buisje gaat weer open. Na ongeveer *
 
 Let op: de ontsteking en het slijm zijn er nog.
 
-### Stap 5: Ontstekingsremmer
+### Stap 6: Ontstekingsremmer
 
-![Ontstekingsremmer](beelden/longen-5-ontstekingsremmer.svg)
+![Ontstekingsremmer](beelden/longen-6-ontstekingsremmer.svg)
 
 #### Ontstekingsremmer: langzaam
 
 Dit medicijn maakt de **ontsteking minder**. Het buisje wordt weer ruimer en er komt minder slijm.
 
 Het werkt na **een paar weken**. Je gebruikt het meestal elke dag, ook als je je goed voelt.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Twee soorten medicijnen
 
@@ -112,4 +120,4 @@ Je wordt steeds benauwder en je medicijnen helpen niet. Je kunt moeilijk een zin
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

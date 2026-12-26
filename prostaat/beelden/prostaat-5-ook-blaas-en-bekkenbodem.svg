@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Uitleg-beeldbank · CC BY-SA 4.0 · Huisartsenpraktijk Tolgaarde / Socev · Anatomie op basis van Servier Medical Art (https://smart.servier.com), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), aangepast: andere kleuren, lijnen en verhoudingen, en eigen toevoegingen -->
+<svg xmlns="http://www.w3.org/2000/svg" class="beeld" viewBox="0 0 600 520" role="img" aria-labelledby="prostaat-t" width="600" height="520"><title id="prostaat-t">Prostaat: goedaardige vergroting en prostaatkanker, stap 5 van 5: Ook blaas en bekkenbodem. Hele reeks: Eerst waar de prostaat zit: onder de blaas, rond de plasbuis. Daarna van dichtbij. De plasbuis loopt van de blaas dwars door het midden van de prostaat naar buiten. Een grotere prostaat kan de plasbuis dichtdrukken. Prostaatkanker groeit meestal aan de buitenkant van de prostaat; de plasbuis blijft dan vrij. Ook de blaasspier en de bekkenbodemspieren spelen mee bij plasklachten.</title><style>
+svg { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.beeld .lab { font-size: 24px; fill: #24201f; }
+.beeld .wijs { fill: none; stroke: #5d5753; stroke-width: 1.8; }
+.beeld .punt { fill: #24201f; stroke: #fff; stroke-width: 1.2; }
+.beeld .lab.h { paint-order: stroke; stroke: #f8e6dc; stroke-width: 9px; stroke-linejoin: round; }
+.beeld .pomp { transform-box: fill-box; transform-origin: 50% 40%; animation: pomp 1.1s ease-in-out infinite; }
+.beeld .pomp.zwak { animation-name: pompzwak; animation-duration: 1.3s; }
+@keyframes pomp { 0%, 55%, 100% { transform: scale(1); } 22% { transform: scale(.965); } }
+@keyframes pompzwak { 0%, 55%, 100% { transform: scale(1); } 22% { transform: scale(.99); } }
+@media (prefers-reduced-motion: reduce) { .beeld .pomp { animation: none !important; } }
+.beeld .getal { font-size: 52px; font-weight: 700; }
+.beeld .lab.wit { fill: #fff; font-weight: 700; }
+/* tekeningen: kleuren en bewegingen */
+.zweef { animation: zweef 3.2s ease-in-out infinite alternate; transform-box: fill-box; }
+.zweef.b { animation-delay: -1.1s; } .zweef.c { animation-delay: -2.1s; } .zweef.d { animation-duration: 2.6s; }
+@keyframes zweef { from { transform: translate(-3px, -4px); } to { transform: translate(4px, 4px); } }
+.stroom { stroke-dasharray: 10 14; animation: stroom 1.4s linear infinite; }
+.stroom.traag { animation-duration: 3.2s; }
+@keyframes stroom { to { stroke-dashoffset: -48; } }
+.klop { transform-box: fill-box; transform-origin: center; animation: klop 1s ease-in-out infinite; }
+.klop.zwak { animation: klopzwak 1.25s ease-in-out infinite; }
+@keyframes klop { 0%, 60%, 100% { transform: scale(1); } 20% { transform: scale(1.13); } }
+@keyframes klopzwak { 0%, 60%, 100% { transform: scale(1); } 20% { transform: scale(1.04); } }
+.golf { transform-box: fill-box; transform-origin: center; animation: golf 1.6s ease-out infinite; }
+@keyframes golf { 0% { transform: scale(.1); opacity: .9; } 70% { opacity: .35; } 100% { transform: scale(1); opacity: 0; } }
+.seintje { stroke-dasharray: 26 400; animation: seintje 1.6s linear infinite; }
+@keyframes seintje { 0%, 30% { stroke-dashoffset: 26; } 75%, 100% { stroke-dashoffset: -260; } }
+.flikker { animation: flikker .9s steps(2, jump-none) infinite; }
+.flikker.b { animation-duration: .7s; animation-delay: -.3s; } .flikker.c { animation-duration: 1.1s; animation-delay: -.5s; }
+@keyframes flikker { 0% { opacity: 1; } 100% { opacity: .15; } }
+.kamerslag { animation: kamerslag 4.6s linear infinite; }
+@keyframes kamerslag { 0%, 4%, 17%, 21%, 30%, 34%, 58%, 62%, 70%, 74%, 92%, 96%, 100% { opacity: 0; }
+  2%, 19%, 32%, 60%, 72%, 94% { opacity: .55; } }
+.kamerslag-r { animation: kamerslagr 1.6s linear infinite; }
+@keyframes kamerslagr { 0%, 45%, 62%, 100% { opacity: 0; } 52% { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) {
+  .zweef, .stroom, .klop, .golf, .seintje, .flikker, .kamerslag, .kamerslag-r { animation: none !important; }
+  .golf { transform: scale(.4); opacity: .5; } .seintje { stroke-dasharray: none; opacity: .7; }
+  .kamerslag, .kamerslag-r { opacity: .3; } .flikker { opacity: .8; }
+}
+</style><g><path d="M104 392C140 424 220 462 288 466M312 466C380 462 460 424 496 392" fill="none" stroke="#8f3f3a" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/><path d="M104 392C140 424 220 462 288 466M312 466C380 462 460 424 496 392" fill="none" stroke="#c25648" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/></g><g><path d="M300 4.9C396.1 4.9 455 63.8 455 147.5C455 225 362 262.2 320.1 311.8L320.1 345.9L279.9 345.9L279.9 311.8C238 262.2 145 225 145 147.5C145 63.8 203.9 4.9 300 4.9Z" fill="#e9a396" stroke="#8f3f3a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><g fill="none" stroke="#a8433a" stroke-width="6" stroke-dasharray="16 9"><path d="M300 15.8C389.4 15.8 444.1 70.5 444.1 148.4C444.1 220.4 357.7 258.3 318.1 306L318.1 338.7L281.9 338.7L281.9 306C242.3 258.3 155.8 220.4 155.8 148.4C155.8 70.5 210.6 15.8 300 15.8Z"/></g><path d="M300 26.6C382.6 26.6 433.3 77.3 433.3 149.2C433.3 215.9 353.3 254.3 315.1 300.1L315.1 331.6L284.9 331.6L284.9 300.1C246.7 254.3 166.7 215.9 166.7 149.2C166.7 77.3 217.4 26.6 300 26.6Z" fill="#f3b6a8"/><path d="M300 35.9C376.9 35.9 424 83 424 150C424 212 349.6 250.9 308.5 295.1L308.5 325.4L291.5 325.4L291.5 295.1C250.4 250.9 176 212 176 150C176 83 223.1 35.9 300 35.9Z" fill="#f3d873"/></g><g><path d="M300 298.8V516" fill="none" stroke="#8f3f3a" stroke-width="18" stroke-linejoin="round" stroke-linecap="butt"/><path d="M300 295.8V516" fill="none" stroke="#f3d873" stroke-width="13" stroke-linejoin="round" stroke-linecap="butt"/><path d="M300 304C266.8 292.6 209.8 298.8 205 336.2C202.1 373.7 252.5 400.7 288.6 402.8L311.4 402.8C347.5 400.7 397.9 373.7 395 336.2C390.2 298.8 333.2 292.6 300 304Z" fill="#eda394" stroke="#8f3f3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M293 296.8C293 314.8 297 324.8 297 346.8C297 370.8 293 382.8 293 402.8H307C307 382.8 303 370.8 303 346.8C303 324.8 307 314.8 307 296.8Z" fill="#f3d873" stroke="#8f3f3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></g><g><path class="stroom" d="M300 288.8V510" stroke="#b8902a" stroke-width="2" fill="none"/></g><text class="lab" x="300" y="150" text-anchor="middle">blaas</text><g><path class="wijs" d="M484.1 329.8L384 344.8"/><circle class="punt" cx="384" cy="344.8" r="3.6"/><text class="lab" x="592" y="324.8" text-anchor="end"><tspan x="592">prostaat</tspan><tspan x="592" dy="27">drukt</tspan></text></g><g><path class="wijs" d="M459.5 62L437 112"/><circle class="punt" cx="437" cy="112" r="3.6"/><text class="lab" x="592" y="44" text-anchor="end"><tspan x="592">blaasspier</tspan><tspan x="592" dy="27">werkt</tspan><tspan x="592" dy="27">minder</tspan></text></g><g><path class="wijs" d="M462 458L462 424"/><circle class="punt" cx="462" cy="424" r="3.6"/><text class="lab" x="592" y="482" text-anchor="end"><tspan x="592">bekkenbodem</tspan><tspan x="592" dy="27">werkt niet goed</tspan></text></g></svg>

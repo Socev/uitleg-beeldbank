@@ -4,7 +4,7 @@ Een blaasontsteking komt veel voor en is meestal niet ernstig. Soms gaat de infe
 
 ## 1. Wat gebeurt er bij een infectie?
 
-Legenda: bacterie, plas, ontsteking in het weefsel.
+Legenda: bacterie, plas, ontstoken.
 
 ### Stap 1: Gezond
 
@@ -51,6 +51,8 @@ Bij mannen kan de infectie ook **de prostaat** ingaan. Ook dat is een infectie i
 Je wordt opeens ziek: **koorts**, en **pijn tussen je anus en je balzak**.
 
 In het begin is er soms geen koorts. Ouderen krijgen niet altijd koorts. Je hebt altijd antibiotica nodig. Bel dezelfde dag.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Hoe testen we je plas?
 
@@ -117,6 +119,8 @@ Slik de antibiotica op vaste tijden en tot ze op zijn, ook als je je al beter vo
 
 Ben je zwanger of gaat het om een kind? Dan kiest de huisarts soms een ander middel.
 
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
+
 ## 4. Wat kun je zelf doen?
 
 - **Drink veel**, tot 3 liter per dag: water, thee of melk. Heb je hartfalen? Vraag je arts hoeveel je mag drinken.
@@ -171,4 +175,4 @@ Bel dan **dezelfde dag**.
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.

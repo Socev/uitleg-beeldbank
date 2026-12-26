@@ -14,7 +14,9 @@ Fijn dat je wilt meedoen. Deze afspraken houden de beeldbank betrouwbaar en brui
 5. **Geen praktijkgegevens die verouderen.** Geen telefoonnummers, openingstijden of namen van medewerkers.
    Landelijke nummers (112, 113) mogen.
 6. **Eigen werk.** Tekeningen en teksten maak je zelf, of je hebt het recht ze onder CC BY-SA 4.0 te delen.
-   Geen plaatjes van internet overnemen.
+   Geen plaatjes van internet overnemen. Uitzondering: beelden met een open licentie die bewerken en delen toestaat, zoals
+   [Servier Medical Art](https://smart.servier.com) (CC BY 4.0). Noem dan de bron, de licentie en dat je het beeld hebt
+   aangepast: in het SVG-bestand, in `bronnen.md` en in `docs/bronnen-tekeningen.md`.
 
 ## Vorm
 

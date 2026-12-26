@@ -49,8 +49,8 @@ ul.punten li::marker { color: var(--rood); }
 
 /* stap-voor-stap */
 .knoppen { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
-.knoppen button { font: inherit; font-size: .95rem; font-weight: 600; cursor: pointer; color: var(--tekst);
-  padding: .55rem 1rem; min-height: 2.6rem; border-radius: 999px; border: 2px solid var(--rand); background: var(--bg); }
+.knoppen button { font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; color: var(--tekst);
+  padding: .5rem .8rem; min-height: 2.6rem; border-radius: 999px; border: 2px solid var(--rand); background: var(--bg); }
 .knoppen button[aria-pressed="true"] { background: var(--blauw); border-color: var(--blauw); color: #fff; }
 .knoppen button:focus-visible { outline: 3px solid #f2b233; outline-offset: 2px; }
 .stap-teksten { display: grid; }
@@ -69,7 +69,7 @@ ul.punten li::marker { color: var(--rood); }
 .kaart .wanneer { font-weight: 700; color: var(--blauw); }
 .let-op { border-left: 6px solid var(--rood); background: #fdf0f0; border-radius: 10px; padding: .9rem 1.1rem; }
 .let-op h3 { margin: 0 0 .4rem; font-size: 1.15rem; }
-.bel { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.bel { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
 .bel .kaart h3 { display: flex; gap: .5rem; align-items: center; }
 .bel .spoed { border-color: var(--rood); background: #fdf0f0; }
 .label { display: inline-block; padding: .1rem .55rem; border-radius: 6px; font-size: .8rem; font-weight: 700;
@@ -156,3 +156,24 @@ ul.punten li::marker { color: var(--rood); }
   a { color: inherit; }
   .voet .meer a::after { content: " (" attr(href) ")"; font-weight: 400; }
 }
+
+/* anatomische tekeningen: een lettergrootte, aanwijslijn met stip */
+.beeld .lab { font-size: 24px; fill: #24201f; }
+.beeld .wijs { fill: none; stroke: #5d5753; stroke-width: 1.8; }
+.beeld .punt { fill: #24201f; stroke: #fff; stroke-width: 1.2; }
+.beeld .lab.h { paint-order: stroke; stroke: #f8e6dc; stroke-width: 9px; stroke-linejoin: round; }
+.beeld .pomp { transform-box: fill-box; transform-origin: 50% 40%; animation: pomp 1.1s ease-in-out infinite; }
+.beeld .pomp.zwak { animation-name: pompzwak; animation-duration: 1.3s; }
+@keyframes pomp { 0%, 55%, 100% { transform: scale(1); } 22% { transform: scale(.965); } }
+@keyframes pompzwak { 0%, 55%, 100% { transform: scale(1); } 22% { transform: scale(.99); } }
+@media (prefers-reduced-motion: reduce) { .beeld .pomp { animation: none !important; } }
+.bron { color: var(--zacht); font-size: .8rem; margin-top: .6rem; }
+.bron a { color: inherit; }
+.blok .twee:has(.beeld) { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+figure svg.beeld { max-height: 70vh; }
+@media (max-width: 880px) { .blok .twee:has(.beeld) { grid-template-columns: 1fr; } figure svg.beeld { max-height: none; } }
+@media (max-width: 600px) { main { padding: .9rem .7rem 1.6rem; } .blok { padding: 1rem .8rem 1.1rem; } }
+@media (min-width: 1600px) { main { max-width: 1480px; } }
+@media (max-width: 480px) { .kop { gap: .6rem; } .kop .praktijk { font-size: .75rem; } .kop .terug { font-size: .85rem; padding: .4rem .7rem; } }
+.beeld .getal { font-size: 52px; font-weight: 700; }
+.beeld .lab.wit { fill: #fff; font-weight: 700; }

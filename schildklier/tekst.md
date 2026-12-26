@@ -4,11 +4,19 @@ Je schildklier maakt een hormoon dat je lichaam op tempo houdt. Werkt hij te lan
 
 ## 1. Wat doet je schildklier en wat gebeurt er?
 
-Legenda: schildklier-hormoon in je bloed, TSH: seintje van je hersenen, schildklier.
+Legenda: schildklier-hormoon in je bloed.
 
-### Stap 1: Gewone schildklier
+### Stap 1: Waar zit het?
 
-![Gewone schildklier](beelden/lichaam-1-gewone-schildklier.svg)
+![Waar zit het?](beelden/lichaam-1-waar-zit-het.svg)
+
+#### Je schildklier
+
+Je schildklier zit **voor in je hals**, onder je strottenhoofd en voor je luchtpijp. Hij heeft de vorm van een vlinder.
+
+### Stap 2: Gewone schildklier
+
+![Gewone schildklier](beelden/lichaam-2-gewone-schildklier.svg)
 
 #### Een gewone schildklier
 
@@ -18,9 +26,9 @@ Hij maakt **schildklier-hormoon**. Dat gaat met je bloed naar je hele lichaam. H
 
 Je hersenen houden in de gaten of er genoeg hormoon is. Ze geven je schildklier een seintje met het hormoon **TSH**.
 
-### Stap 2: Te langzaam
+### Stap 3: Te langzaam
 
-![Te langzaam](beelden/lichaam-2-te-langzaam.svg)
+![Te langzaam](beelden/lichaam-3-te-langzaam.svg)
 
 #### Je schildklier werkt te langzaam
 
@@ -32,9 +40,9 @@ Je hersenen maken dan juist **meer TSH**. Dat zie je in je bloed: weinig schildk
 
 Meestal komt het door de **ziekte van Hashimoto**. Je afweer valt dan je eigen schildklier aan.
 
-### Stap 3: Met het tablet
+### Stap 4: Met het tablet
 
-![Met het tablet](beelden/lichaam-3-met-het-tablet.svg)
+![Met het tablet](beelden/lichaam-4-met-het-tablet.svg)
 
 #### Met het tablet
 
@@ -43,6 +51,8 @@ Je slikt elke dag een **tablet met schildklier-hormoon**. Het werkt hetzelfde al
 Zo komt er weer **genoeg hormoon** in je bloed. Na **een aantal weken** merk je dat het helpt.
 
 Je schildklier zelf gaat er niet beter van werken. Daarom slik je het tablet meestal **je hele leven**.
+
+Anatomie: [Servier Medical Art](https://smart.servier.com/), smart.servier.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), bewerkt door Huisartsenpraktijk Tolgaarde.
 
 ## 2. Het tablet: zo neem je het in
 
@@ -141,4 +151,4 @@ Je hebt meteen meer van je tablet nodig. **Bel zo snel mogelijk voor een afspraa
 
 Deze uitleg is algemeen. Wat voor jou geldt, bespreek je met je huisarts.
 
-Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl).
+Tekst en tekeningen: Huisartsenpraktijk Tolgaarde / Socev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Anatomie op basis van [Servier Medical Art](https://smart.servier.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), aangepast.
